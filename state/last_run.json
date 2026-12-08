@@ -1,32 +1,32 @@
 {
- "run_id": "e226b8ace689442b9c6813bfed443b1f",
- "run_at": "2026-12-06T18:59:35.881558Z",
- "overall": "degraded",
- "line": "1 source degraded",
+ "run_id": "3938beb690d6411caa9e9f292938dcd1",
+ "run_at": "2026-12-08T00:14:36.958478Z",
+ "overall": "failed",
+ "line": "1 source failed",
  "sources": {
   "cfpb-complaints": {
    "status": "ok",
-   "detail": "latest 2026-12-06, 17,937 received on 2026-12-04"
+   "detail": "latest 2026-12-07, 2,058 received on 2026-12-06"
   },
   "nyc-311": {
-   "status": "ok",
-   "detail": "latest 2026-12-05 01:51 EST, 11,110 on 2026-12-04"
+   "status": "failed",
+   "detail": "GET https://data.cityofnewyork.us/resource/erm2-nwe9.json returned HTTP 503"
   },
   "nyc-tlc": {
-   "status": "degraded",
-   "detail": "yellow 2026-09 published 2026-10-29"
+   "status": "ok",
+   "detail": "yellow 2026-10 published 2026-12-07"
   },
   "open-meteo-archive": {
    "status": "ok",
-   "detail": "archive through 2026-12-06, 24 hourly rows on 2026-12-05"
+   "detail": "archive through 2026-12-07, 24 hourly rows on 2026-12-06"
   },
   "treasury-dts": {
    "status": "ok",
-   "detail": "DTS record_date 2026-12-03 (Thu), 4 rows"
+   "detail": "DTS record_date 2026-12-04 (Fri), 4 rows"
   },
   "usgs-earthquakes": {
    "status": "ok",
-   "detail": "newest event 12 min ago, 24h count 223"
+   "detail": "newest event 11 min ago, 24h count 246"
   }
  }
 }
