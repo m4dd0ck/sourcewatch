@@ -1,16 +1,16 @@
 {
- "run_id": "7693692c720c48fa96159d86b8a37fcb",
- "run_at": "2026-12-28T21:18:01.852556Z",
- "overall": "failed",
- "line": "1 source failed, 1 source degraded",
+ "run_id": "76cf518b34404a83800bc38c15f9c734",
+ "run_at": "2026-12-29T18:27:08.496889Z",
+ "overall": "degraded",
+ "line": "1 source degraded",
  "sources": {
   "cfpb-complaints": {
-   "status": "failed",
-   "detail": "GET https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/ failed after 3 attempts: ReadTimeout: The read operation timed out"
+   "status": "ok",
+   "detail": "latest 2026-12-29, 3,930 received on 2026-12-27"
   },
   "nyc-311": {
    "status": "ok",
-   "detail": "latest 2026-12-27 02:50 EST, 8,602 on 2026-12-26"
+   "detail": "latest 2026-12-28 03:04 EST, 8,786 on 2026-12-27"
   },
   "nyc-tlc": {
    "status": "degraded",
@@ -18,7 +18,7 @@
   },
   "open-meteo-archive": {
    "status": "ok",
-   "detail": "archive through 2026-12-28, 24 hourly rows on 2026-12-27"
+   "detail": "archive through 2026-12-29, 24 hourly rows on 2026-12-28"
   },
   "treasury-dts": {
    "status": "ok",
@@ -26,7 +26,7 @@
   },
   "usgs-earthquakes": {
    "status": "ok",
-   "detail": "newest event 3 min ago, 24h count 228"
+   "detail": "newest event 37 min ago, 24h count 201"
   }
  }
 }
