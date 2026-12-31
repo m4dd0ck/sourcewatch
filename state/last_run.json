@@ -1,16 +1,16 @@
 {
- "run_id": "70abeb43ccc648b193e43a6e9b53e2c8",
- "run_at": "2026-12-30T22:42:02.345640Z",
+ "run_id": "ef53db0877504edfbf2a022fa0a093dd",
+ "run_at": "2026-12-31T18:21:08.167386Z",
  "overall": "degraded",
  "line": "1 source degraded",
  "sources": {
   "cfpb-complaints": {
    "status": "ok",
-   "detail": "latest 2026-12-30, 15,711 received on 2026-12-28"
+   "detail": "latest 2026-12-31, 20,459 received on 2026-12-29"
   },
   "nyc-311": {
    "status": "ok",
-   "detail": "latest 2026-12-29 02:06 EST, 12,013 on 2026-12-28"
+   "detail": "latest 2026-12-30 03:04 EST, 11,201 on 2026-12-29"
   },
   "nyc-tlc": {
    "status": "degraded",
@@ -18,7 +18,7 @@
   },
   "open-meteo-archive": {
    "status": "ok",
-   "detail": "archive through 2026-12-30, 24 hourly rows on 2026-12-29"
+   "detail": "archive through 2026-12-31, 24 hourly rows on 2026-12-30"
   },
   "treasury-dts": {
    "status": "ok",
@@ -26,7 +26,7 @@
   },
   "usgs-earthquakes": {
    "status": "ok",
-   "detail": "newest event 12 min ago, 24h count 225"
+   "detail": "newest event 10 min ago, 24h count 198"
   }
  }
 }
